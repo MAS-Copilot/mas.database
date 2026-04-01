@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<DocumentationFile>../../build/APIDocumentation/MAS.Database.xml</DocumentationFile>
+
+		<Version>1.0.0</Version>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.0.0</FileVersion>
+
+		<Authors>MAS(厦门威光)研发部</Authors>
+		<Company>MAS(厦门威光)</Company>
+		<Copyright>Copyright (c) MAS(厦门威光) Corporation. All rights reserved.</Copyright>
+
+		<PackageId>MAS.Database</PackageId>
+		<Title>MAS.Database</Title>
+		<Description>一个通用的数据库访问与实体查询基础组件库</Description>
+
+		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<RepositoryUrl>https://github.com/MAS-Copilot/mas-database</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageLicenseFile>LICENSE</PackageLicenseFile>
+
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+
+		<PackageReleaseNotes>提供数据库操作、元数据管理、实体查询及初始化能力的基础设施组件</PackageReleaseNotes>
+
+		<PackageTags>
+			Database;ORM;DataAccess;Repository;MySql;SqlServer;EntityQuery;DAL;CSharp;DotNet;MAS
+		</PackageTags>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.5" />
+		<PackageReference Include="MySqlConnector" Version="2.4.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\LICENSE" Pack="true" PackagePath="\" />
+		<None Include="README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+</Project>

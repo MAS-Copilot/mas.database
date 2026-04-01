@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="LICENSE" />
+    <File Path="logo-RemoveBG.png" />
+    <File Path="logo.ico" />
+    <File Path="SECURITY.md" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/MAS.DatabaseUnitTest.csproj" />
+  </Folder>
+  <Project Path="src\MAS.Database.csproj" />
+</Solution>
